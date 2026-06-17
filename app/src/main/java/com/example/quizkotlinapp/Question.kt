@@ -1,0 +1,13 @@
+package com.example.quizkotlinapp
+
+import java.io.Serializable
+
+data class Question(
+    val id: Int,
+    val topic: String,
+    val question: String,
+    val options: List<String>,
+    val correctAnswerIndex: Int,
+    val explanation: String,
+    var selectedAnswerIndex: Int? = null
+) : Serializable
